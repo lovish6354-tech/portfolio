@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovish Mittal – Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0f172a;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        header h1 {
+            font-size: 55px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        header p {
+            font-size: 22px;
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        .links a {
+            margin-right: 20px;
+            font-size: 19px;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            font-family: 'Inter', sans-serif;
+        }
+        .links a:hover { color: #fff; text-shadow: 0 0 12px #38bdf8; }
+
+        .container { width: 90%; max-width: 1150px; margin: 50px auto; }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            border-left: 6px solid #38bdf8;
+            padding-left: 12px;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .section { margin-bottom: 45px; animation: fadeInUp 0.6s ease; }
+
+        .about, .skills, .projects, .experience, .education, .certifications {
+            background: #1e293b;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.55);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            font-size: 17px;
+        }
+        .about:hover, .skills:hover, .projects:hover, .experience:hover, .education:hover, .certifications:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 32px rgba(0,0,0,0.65);
+        }
+
+        .skill-box {
+            display: inline-block;
+            background: #0ea5e9;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            margin: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            font-family: 'Montserrat', sans-serif;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+        .skill-box:hover {
+            background: #38bdf8;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+            transform: scale(1.08);
+        }
+
+        ul { margin-left: 25px; line-height: 1.8; font-size: 16px; }
+
+        footer {
+            text-align: center;
+            margin: 60px 0 25px;
+            padding: 20px;
+            color: #94a3b8;
+            font-size: 16px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    /* Modern Feature Enhancements */
+
+        /* Floating neon hover effect */
+        .glow:hover {
+            box-shadow: 0 0 20px #38bdf8, 0 0 40px #38bdf8;
+        }
+
+        /* Glassmorphism enhancements */
+        .glass {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Smooth fade scroll animations */
+        @keyframes fadeUp {
+            0% {opacity:0; transform: translateY(30px);} 
+            100% {opacity:1; transform: translateY(0);} 
+        }
+        .animate {
+            animation: fadeUp 0.8s ease forwards;
+        }
+
+        /* Modern project card style */
+        .project-card {
+            background:#1e293b;
+            padding:25px;
+            border-radius:12px;
+            margin:12px 0;
+            box-shadow:0 6px 20px rgba(0,0,0,0.4);
+            transition:0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow:0 10px 30px rgba(0,0,0,0.6);
+        }
+
+    /* Animated Glowing Border */
+        .photo-wrapper {
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            padding:5px;
+            animation: glowBorder 4s linear infinite;
+            background: linear-gradient(45deg,#38bdf8,#0ea5e9,#6366f1,#a855f7);
+            background-size:300% 300%;
+        }
+        @keyframes glowBorder { 0%{background-position:0 50%;} 50%{background-position:100% 50%;} 100%{background-position:0 50%;} }
+        .glow-photo {width:100%;height:100%;border-radius:50%;border:3px solid #fff;}
+
+        /* Gradient Animated Text */
+        .gradient-text h1 {
+            background: linear-gradient(90deg,#38bdf8,#818cf8,#a855f7);
+            background-size:200% 200%;
+            animation: textGradient 6s ease infinite;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        @keyframes textGradient {0%{background-position:0%}50%{background-position:100%}100%{background-position:0%}}
+
+        /* Dark/Light Mode Toggle */
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background:#1e293b;
+            color:#fff;
+            padding:10px 15px;
+            border-radius:8px;
+            cursor:pointer;
+            box-shadow:0 4px 12px rgba(0,0,0,0.4);
+        }
+
+        /* AOS-like scroll animation */
+        .aos {opacity:0; transform:translateY(40px); transition:0.8s ease;}
+        .aos.show {opacity:1; transform:translateY(0);}
+
+    /* Premium Profile Photo Section */
+        .profile-photo-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+        .photo-ring {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            padding: 6px;
+            background: conic-gradient(
+                from 0deg,
+                #38bdf8,
+                #818cf8,
+                #a855f7,
+                #38bdf8
+            );
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @keyframes spin { 0% {transform: rotate(0deg);} 100% {transform: rotate(360deg);} }
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #0f172a;
+            box-shadow: 0 0 25px rgba(56,189,248,0.4);
+        }
+
+        /* Enhanced header spacing */
+        header { padding-top: 100px !important; }
+
+        /* Section animation improvements */
+        .aos {opacity:0; transform:translateY(50px); transition:1s ease;} 
+        .aos.show {opacity:1; transform:translateY(0);} 
+
+        /* Floating particles */
+        .enhanced-photo-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+        .floating-particles::before,
+        .floating-particles::after {
+            content: "";
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            background: radial-gradient(circle, rgba(56,189,248,0.6), transparent);
+            border-radius: 50%;
+            animation: floatParticles 6s ease-in-out infinite alternate;
+            filter: blur(25px);
+        }
+        .floating-particles::after {
+            width: 220px;
+            height: 220px;
+            animation-duration: 8s;
+            background: radial-gradient(circle, rgba(168,85,247,0.6), transparent);
+        }
+        @keyframes floatParticles {
+            0%{ transform: translate(-40px, -20px);} 
+            100%{ transform: translate(40px, 20px);} 
+        }
+
+        /* Blob animation */
+        .blob {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #38bdf8, #a855f7);
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.35;
+            animation: blobMove 12s ease-in-out infinite;
+        }
+        @keyframes blobMove {
+            0%{ transform: translate(0,0) scale(1);} 
+            50%{ transform: translate(30px, -40px) scale(1.2);} 
+            100%{ transform: translate(0,0) scale(1);} 
+        }
+
+        /* Glass Card */
+        .glass-card {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            backdrop-filter: blur(16px);
+            padding: 25px;
+            border-radius: 22px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+
+        .profile-tag {
+            margin-top: 18px;
+            color: #cbd5e1;
+            font-size: 18px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        /* Hover Zoom Effect */
+        .enhanced-hover {
+            transition: transform 0.5s ease;
+        }
+        .enhanced-hover:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #0f172a;
+            box-shadow: 0 0 30px rgba(56,189,248,0.5);
+        }
+
+        </style>
+    <script>
+        // Dark/Light Mode Toggle
+        function toggleTheme(){
+            document.body.classList.toggle('light');
+        }
+        window.addEventListener('scroll',()=>{
+            document.querySelectorAll('.aos').forEach(el=>{
+                if(el.getBoundingClientRect().top < window.innerHeight - 100){
+                    el.classList.add('show');
+                }
+            });
+        });
+    </script>
+</head>
+<body style="scroll-behavior:smooth;">
+    <header class="gradient-text">
+        <div style="display:flex; flex-direction:column; align-items:center;">
+            <div class="enhanced-photo-wrapper">
+    <div class="floating-particles"></div>
+    <div class="blob"></div>
+
+    <div class="glass-card">
+        <div class="photo-ring enhanced-hover">
+            <img src="Gemini_Generated_Image_wbl1ziwbl1ziwbl1.png" alt="Profile Photo" class="profile-photo" />
+        </div>
+        <p class="profile-tag">Aspiring Python & Web Developer</p>
+    </div>
+</div>
+            </div>
+            <h1>Lovish Mittal</h1>
+            <p>Python Developer | Web Developer (WordPress / Django) | Problem Solver</p>
+            <div class="links" style="margin-top: 20px;">
+                <a href="https://github.com/lovish6354-tech">GitHub</a>
+                <a href="https://www.linkedin.com/in/lovish-mittal-343968386/">LinkedIn</a>
+                <a href="https://leetcode.com/u/LOVISH_123/">LeetCode</a>
+                <a href="mailto:lovishmittal6354@gmail.com">Email</a>
+                <a href="tel:9977326354">Phone</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Modern Floating Navigation Bar -->
+    <nav style="position: sticky; top: 0; z-index: 999; backdrop-filter: blur(12px); background: rgba(15,23,42,0.65); padding: 18px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.4); display:flex; justify-content:center; gap:40px;">
+        <a href="#about" style="color:#38bdf8; font-size:18px; text-decoration:none; font-weight:600; transition:0.3s;">About</a>
+        <a href="#skills" style="color:#38bdf8; font-size:18px; text-decoration:none; font-weight:600; transition:0.3s;">Skills</a>
+        <a href="#projects" style="color:#38bdf8; font-size:18px; text-decoration:none; font-weight:600; transition:0.3s;">Projects</a>
+        <a href="#experience" style="color:#38bdf8; font-size:18px; text-decoration:none; font-weight:600; transition:0.3s;">Experience</a>
+        <a href="#education" style="color:#38bdf8; font-size:18px; text-decoration:none; font-weight:600; transition:0.3s;">Education</a>
+    </nav>
+
+    <div class="container">
+        <section id="about" class="section about">
+            <h2>About Me</h2>
+            <p>
+                Computer Science enthusiast with strong knowledge of Python, Django, WordPress, and front‑end development.
+                Passionate about building optimized applications, solving logical problems, and writing clean, structured code.
+                Looking for opportunities in IT companies to contribute and grow as a developer.
+            </p>
+        </section>
+
+        <section id="skills" class="section skills">
+            <h2>Skills</h2>
+            <div class="skill-box">Python</div>
+            <div class="skill-box">Django</div>
+            <div class="skill-box">MySQL</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript (Basic)</div>
+            <div class="skill-box">WordPress</div>
+          
+        </section>
+
+        <section id="experience" class="section experience">
+            <h2>Experience</h2>
+            <h3>Web Developer Intern – Welkin Getter Global IT Solutions (Sep 2024 – Nov 2024)</h3>
+            <ul>
+                <li>Developed and customized WordPress websites using themes and plugins.</li>
+                <li>Designed responsive page layouts with Elementor / Gutenberg.</li>
+                <li>Optimized website performance and fixed UI/UX issues.</li>
+                <li>Assisted in troubleshooting, maintenance, and feature implementation.</li>
+            </ul>
+        </section>
+
+        <section id="education" class="section education aos">
+            <h2><i class="fas fa-graduation-cap" style="color:#38bdf8; margin-right:10px;"></i>Education</h2>
+            <ul style="list-style:none; padding-left:0;">
+                <li style="margin-bottom:20px; display:flex; align-items:flex-start; gap:15px;">
+                    <i class="fas fa-university" style="font-size:24px; color:#38bdf8;"></i>
+                    <div>
+                        <strong>BCA – RPL Maheshwari College (2023–2026)</strong><br>
+                        CGPA: 8.5
+                    </div>
+                </li>
+
+                <li style="margin-bottom:20px; display:flex; align-items:flex-start; gap:15px;">
+                    <i class="fas fa-school" style="font-size:24px; color:#38bdf8;"></i>
+                    <div>
+                        <strong>12th – Sarafa Vidhya Niketan (2020)</strong><br>
+                        Percentage: 75.5%
+                    </div>
+                </li>
+
+                <li style="margin-bottom:10px; display:flex; align-items:flex-start; gap:15px;">
+                    <i class="fas fa-book-reader" style="font-size:24px; color:#38bdf8;"></i>
+                    <div>
+                        <strong>10th – Sarafa Vidhya Niketan (2018)</strong><br>
+                        Percentage: 75%
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- FontAwesome Icons -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+        <section class="section certifications">
+            <h2>Certifications</h2>
+            <ul>
+                <li><strong>Web Developer Intern Certificate</strong> – Welkin Getter Global IT Solutions</li>
+                <li><strong>Full Stack Training Certificate</strong> – Anudip Foundation (Python, Django, HTML, CSS, JS, MySQL)</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="section projects">
+            <h2>Projects</h2>
+             <h3>Library Management System – Python</h3>
+            <ul>
+                <li>Full system for book issue/return and fine management.</li>
+                <li>Used File handling / SQLite for data storage.</li>
+                <li>Designed modular Python functions & error handling.</li>
+                <li>Supports text-based or Tkinter interface.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2025 Lovish Mittal | Portfolio
+    </footer>
+
+</body>
+</html>
